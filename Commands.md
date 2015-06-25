@@ -24,3 +24,13 @@
 |/bank give <Account Name> <Amount> [Currency] [World]|**(Admin Command)** Give money in a bank account.|
 |/bank take <Account Name> <Amount> [Currency] [World]|**(Admin Command)** Take money from a bank account.|
 |/bank set <Account Name> <Amount> [Currency] [World]|**(Admin Command)** Set a balance in a bank account.|
+|Shows currency command help|Show currency command help.|
+|/currency add <Name> <Name Plural> <Minor> <Minor Plural>|**(Admin Command)** Add a currency in the system.|
+|/currency edit <name/nameplural/minor/minorplural> <Currency Name> <new Value>|**(Admin Command)** Edit a currency.|
+|/currency delete <Name>|**(Admin Command)** Delete a currency from the system.|
+|/currency info <Name>|**(Admin Command)** Shows information about a currency.|
+|/currency exchange <Currency from> <Currency to> <amount>|**(Admin Command)** Set a currency exchange rate.|
+|/ccsetup|**(Admin Command)** Initial setup command.|
+|/craftconomy|Shows the config command help.|
+|/craftconomy bankprice <Amount>|**(Admin Command)** Change the creation price of a bank account.|
+|/craftconomy holdings <Amount>|**(Admin Command)** Set the default amoutn of money in a player account.|
