@@ -16,3 +16,4 @@
 |/money infinite <Account Name>|**(Admin Command)** Set a account in infinite mode.|
 |/bank|Shows bank help.|
 |/bank create <Account Name>|Create a bank account.|
+|||
