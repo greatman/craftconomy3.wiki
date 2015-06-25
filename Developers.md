@@ -16,6 +16,10 @@ Craftconomy is first abstracted by a Loader because of it's multi-server support
 
 To retrieve a account:
 
-    craftconomy.getAccountManager().getAccount("greatman321");
+    craftconomy.getAccountManager().getAccount("greatman321", false);
+
+To retrieve a bank account:
+
+    craftconomy.getAccountManager().getAccount("awesomeaccount", true);
 
 Within an Account, be sure to use the method with a Cause in it so it can be logged properly.
