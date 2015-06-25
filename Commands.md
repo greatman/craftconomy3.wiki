@@ -16,4 +16,11 @@
 |/money infinite <Account Name>|**(Admin Command)** Set a account in infinite mode.|
 |/bank|Shows bank help.|
 |/bank create <Account Name>|Create a bank account.|
-|||
+|/bank balance <Account Name>|Check the balance of a bank account.|
+|/bank deposit <Account Name> <Amount> [Currency]|Deposit money in a bank account.|
+|/bank withdraw <Account Name> <Amount> [Currency]|Withdraw money from a bank account.|
+|/bank perm <Account Name> <deposit/withdraw/acl/show> <Player Name> <True/False>|Modify the permission of a player.|
+|/bank list|List the bank accounts your have access to.|
+|/bank give <Account Name> <Amount> [Currency] [World]|**(Admin Command)** Give money in a bank account.|
+|/bank take <Account Name> <Amount> [Currency] [World]|**(Admin Command)** Take money from a bank account.|
+|/bank set <Account Name> <Amount> [Currency] [World]|**(Admin Command)** Set a balance in a bank account.|
