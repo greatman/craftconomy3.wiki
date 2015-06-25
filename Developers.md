@@ -15,6 +15,7 @@ Simply get the plugin:
 Craftconomy is first abstracted by a Loader because of it's multi-server support. The Common class contains all the functions you need http://build.greatmancode.com/job/Craftconomy3/javadoc/com/greatmancode/craftconomy3/Common.html to talk to the plugin.
 
 To retrieve a account:
+
     craftconomy.getAccountManager().getAccount("greatman321");
 
 Within an Account, be sure to use the method with a Cause in it so it can be logged properly.
