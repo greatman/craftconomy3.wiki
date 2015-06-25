@@ -12,3 +12,7 @@
 |/money take <Account name> <Amount> [Currency] [World]|**(Admin Command)** Withdraw money from a account.|
 |/money set <Account name> <Amount> [Currency] [World]|*(Admin Command)* Set a balance in a account.|
 |/money create <Account Name>|**(Admin Command)** Create a account.|
+|/money delete <Account Name>|**(Admin Command)** Delete a account.|
+|/money infinite <Account Name>|**(Admin Command)** Set a account in infinite mode.|
+|/bank|Shows bank help.|
+|/bank create <Account Name>|Create a bank account.|
