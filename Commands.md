@@ -11,3 +11,4 @@
 |/money give <Account name> <Amount> [Currency] [World]|**(Admin Command)** Deposit money in a account.|
 |/money take <Account name> <Amount> [Currency] [World]|**(Admin Command)** Withdraw money from a account.|
 |/money set <Account name> <Amount> [Currency] [World]|*(Admin Command)* Set a balance in a account.|
+|/money create <Account Name>|**(Admin Command)** Create a account.|
