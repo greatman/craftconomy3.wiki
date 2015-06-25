@@ -1,9 +1,11 @@
-||craftconomy.money.balance|Display your balance. (/money)|
-||craftconomy.money.balance.others|Display other account balance.|
-||craftconomy.money.pay|Pay someone into his account.|
-||craftconomy.money.top|Display the top list.|
-||craftconomy.money.log|Allow the display of the player account log.|
-||craftconomy.money.log.others|Allow the display of other player log.|
+|Permission|Description|
+| ------------- |:-------------:|
+|craftconomy.money.balance|Display your balance. (/money)|
+|craftconomy.money.balance.others|Display other account balance.|
+|craftconomy.money.pay|Pay someone into his account.|
+|craftconomy.money.top|Display the top list.|
+|craftconomy.money.log|Allow the display of the player account log.|
+|craftconomy.money.log.others|Allow the display of other player log.|
 |craftconomy.money.give|(Admin Permission) Deposit money to a account.|
 |craftconomy.money.set|(Admin Permission) Set the balance of a account.|
 |craftconomy.money.take|(Admin Permission) Withdraw money from a account.|
