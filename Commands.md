@@ -34,3 +34,8 @@
 |/craftconomy|Shows the config command help.|
 |/craftconomy bankprice <Amount>|**(Admin Command)** Change the creation price of a bank account.|
 |/craftconomy holdings <Amount>|**(Admin Command)** Set the default amoutn of money in a player account.|
+|/craftconomy format <long/small/sign/majoronly>|**(Admin Command)** Sets the display format.|
+|/ccgroup|Show the ccgroup command help.|
+|/ccgroup create <Name>|**(Admin Command)** Create a world group.|
+|/ccgroup addworld <Group Name> <World Name>|**(Admin Command)** Add a world to the world group.|
+|/ccgroup delworld <World Name>|**(Admin Command)** Remove a world from a world group. This will revert the world to the default balance.|
